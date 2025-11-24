@@ -11,17 +11,17 @@ document.addEventListener('DOMContentLoaded', function() {
     // ============================================
 
     const studentData = {
-        name: 'Juan Carlos Pérez González',
-        code: 'U20201234',
+        name: 'Marco Carrion Chavez',
+        code: 'U20208125',
         career: 'Ingeniería de Sistemas',
-        location: 'Lima, Perú',
+        location: 'Chimbote, Perú',
         links: {
-            github: 'https://github.com/usuario',
+            github: 'https://github.com/marco-260/marco26',
             linkedin: 'https://linkedin.com/in/usuario',
-            portfolio: 'https://miportafolio.com',
-            email: 'mailto:u20201234@utp.edu.pe',
+            facebook: 'https://www.facebook.com/share/1GsDQ3ccgy/',
+            email: 'carrionchavezmarco2@gmail.com',
             cv: 'documents/cv.pdf',
-            instagram: 'https://instagram.com/usuario'
+            instagram: 'https://www.instagram.com/marcocarrionchavez?igsh=OHRtZmFibTh6cDJv'
         }
     };
 
