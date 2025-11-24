@@ -15,15 +15,16 @@ document.addEventListener('DOMContentLoaded', function() {
         code: 'U20208125',
         career: 'Ingeniería de Sistemas',
         location: 'Chimbote, Perú',
-        links: {
+            links: {
             github: 'https://github.com/marco-260/marco26',
-            linkedin: 'https://linkedin.com/in/usuario',
-            facebook: 'https://www.facebook.com/share/1GsDQ3ccgy/',
+            linkedin: 'https://www.linkedin.com/in/marco-carrion-chavez-465804392/?trk=public-profile-join-page',
+            Facebook: 'https://www.facebook.com/share/1GsDQ3ccgy/',
             email: 'carrionchavezmarco2@gmail.com',
             cv: 'documents/cv.pdf',
             instagram: 'https://www.instagram.com/marcocarrionchavez?igsh=OHRtZmFibTh6cDJv'
         }
     };
+
 
     // ============================================
     // ACTUALIZAR INFORMACIÓN DEL ESTUDIANTE
